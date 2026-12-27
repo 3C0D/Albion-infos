@@ -63,8 +63,55 @@ exemple : **`T3 Anguille de Greenriver | Réduction du temps de refroidissement 
 - **`10`** : quantité produite lors de la cuisine.
 
 
+
 Il manque donc le tableau pour les plats. Et je voudrais y intégrer aussi les poissons. L'orientation n'est pas pour avoir les recettes, mais pour avoir l'utilité en termes d'utilisation, de récupération et autres. 
 
+Je sais pas si à mieux comme site, mais voilà un Avec des résultats concernant les effets. 
+https://www.mejoress.com/albion-online-cooking-recipes-guide/
+
+Ce que la consommation de poissons rapporte. 
+Consuming Fish Bonuses
+
+|---|---|---|---|---|---|
+|Tier|Name|Bonus|Bonus Amount|Fame when consumed<br>(With Premium)|Chopped Fish|
+|1|[Common Rudd](https://wiki.albiononline.com/wiki/Common_Rudd "Common Rudd")|Health Regen|30%|7|1|
+|1|[Common Herring](https://wiki.albiononline.com/wiki/Common_Herring "Common Herring")|Health Regen|30%|7|1|
+|2|[Striped Carp](https://wiki.albiononline.com/wiki/Striped_Carp "Striped Carp")|Health Regen|53%|15|2|
+|2|[Striped Mackarel](https://wiki.albiononline.com/wiki/Striped_Mackerel "Striped Mackerel")|Health Regen|53%|15|2|
+|3|[Albion Perch](https://wiki.albiononline.com/wiki/Albion_Perch "Albion Perch")|Health Regen|75%|22|3|
+|3|[Flatshore Plaice](https://wiki.albiononline.com/wiki/Flatshore_Plaice "Flatshore Plaice")|Health Regen|75%|22|3|
+|3|[Greenriver Eel](https://wiki.albiononline.com/wiki/Greenriver_Eel "Greenriver Eel")|Cooldown Reduction|3,5%|75|10|
+|3|[Stonestream Lurcher](https://wiki.albiononline.com/wiki/Stonestream_Lurcher "Stonestream Lurcher")|Healing Received|3,5%|75|10|
+|3|[Upland Coldeye](https://wiki.albiononline.com/wiki/Upland_Coldeye "Upland Coldeye")|CC Resistance|11,3%|75|10|
+|3|[Greenmoor Clam](https://wiki.albiononline.com/wiki/Greenmoor_Clam "Greenmoor Clam")|Energy Regen|5,3%|75|10|
+|3|[Lowriver Crab](https://wiki.albiononline.com/wiki/Lowriver_Crab "Lowriver Crab")|Energy Cost Reducion|3,5%|75|10|
+|3|[Whitefog Snapper](https://wiki.albiononline.com/wiki/Whitefog_Snapper "Whitefog Snapper")|Max Health|3,5%|75|10|
+|3|[Shallowshore Squid](https://wiki.albiononline.com/wiki/Shallowshore_Squid "Shallowshore Squid")|Crafting Quality&Speed|16|75|10|
+|4|[Bluescale Pike](https://wiki.albiononline.com/wiki/Bluescale_Pike "Bluescale Pike")|Health Regen|113%|30|4|
+|4|[Bluescale Cod](https://wiki.albiononline.com/wiki/Bluescale_Cod "Bluescale Cod")|Health Regen|113%|30|4|
+|5|[Spotted Trout](https://wiki.albiononline.com/wiki/Spotted_Trout "Spotted Trout")|Health Regen|150%|45|6|
+|5|[Spotted Wolffish](https://wiki.albiononline.com/wiki/Spotted_Wolffish "Spotted Wolffish")|Health Regen|150%|45|6|
+|5|[Redspring Eel](https://wiki.albiononline.com/wiki/Redspring_Eel "Redspring Eel")|Cooldown Reduction|6.7%|150|20|
+|5|[Rushwater Lurcher](https://wiki.albiononline.com/wiki/Rushwater_Lurcher "Rushwater Lurcher")|Healing Received|6,7%|150|20|
+|5|[Drybrook Crab](https://wiki.albiononline.com/wiki/Drybrook_Crab "Drybrook Crab")|Energy Cost Reduction|6,7%|150|20|
+|5|[Clearhaze Snapper](https://wiki.albiononline.com/wiki/Clearhaze_Snapper "Clearhaze Snapper")|Max Health|6,7%|150|20|
+|5|[Mountain Blindeye](https://wiki.albiononline.com/wiki/Mountain_Blindeye "Mountain Blindeye")|CC Resistance|22,5%|150|20|
+|5|[Murkwater Clam](https://wiki.albiononline.com/wiki/Murkwater_Clam "Murkwater Clam")|Energy Regen|10%|150|20|
+|5|[Midwater Octopus](https://wiki.albiononline.com/wiki/Midwater_Octopus "Midwater Octopus")|Crafting Quality&Speed|33|150|20|
+|6|[Brightscale Zander](https://wiki.albiononline.com/wiki/Brightscale_Zander "Brightscale Zander")|Health Regen|188%|60|8|
+|6|[Strongfin Salmon](https://wiki.albiononline.com/wiki/Strongfin_Salmon "Strongfin Salmon")|Health Regen|188%|60|8|
+|7|[Danglemouth Catfish](https://wiki.albiononline.com/wiki/Danglemouth_Catfish "Danglemouth Catfish")|Health Regen|225%|75|10|
+|7|[Bluefin Tuna](https://wiki.albiononline.com/wiki/Bluefin_Tuna "Bluefin Tuna")|Health Regen|225%|75|10|
+|7|[Deadwater Eel](https://wiki.albiononline.com/wiki/Deadwater_Eel "Deadwater Eel")|Cooldown Reduction|9,5%|225|30|
+|7|[Thunderfall Lurcher](https://wiki.albiononline.com/wiki/Thunderfall_Lurcher "Thunderfall Lurcher")|Healing Received|9,5%|225|30|
+|7|[Dusthole Crab](https://wiki.albiononline.com/wiki/Dusthole_Crab "Dusthole Crab")|Energy Cost Reduction|9,5%|225|30|
+|7|[Puremist Snapper](https://wiki.albiononline.com/wiki/Puremist_Snapper "Puremist Snapper")|Max Health|9,5%|225|30|
+|7|[Frostpeak Deadeye](https://wiki.albiononline.com/wiki/Frostpeak_Deadeye "Frostpeak Deadeye")|CC Resistance|33,8%|225|30|
+|7|[Blackbog Clam](https://wiki.albiononline.com/wiki/Blackbog_Clam "Blackbog Clam")|Energy Regen|18,9|225|30|
+|7|[Deepwater Kraken](https://wiki.albiononline.com/wiki/Deepwater_Kraken "Deepwater Kraken")|Crafting Quality&Speed|49|225|30|
+|8|[River Sturgeon](https://wiki.albiononline.com/wiki/River_Sturgeon "River Sturgeon")|CC Duration|10%|210|14|
+|8|[Steelscale Swordfish](https://wiki.albiononline.com/wiki/Steelscale_Swordfish "Steelscale Swordfish")|CC Duration|10%|210|14|
+|8|[Shark](https://wiki.albiononline.com/wiki/Shark "Shark")|n/a|n/a|n/a|200|
 
 
 ---
@@ -229,5 +276,3 @@ Réponse du Mode IA pour Tu vas me faire une fiche avec les villes les plus proc
 - **Bonus de rendement (+40 %).** Si vous raffinez en grosse quantité, transportez toujours vos ressources vers leur **ville bonus** (par exemple Lymhurst pour vos fibres ou Fort Sterling pour votre bois) : elles sont juste à côté de Thetford et vous rendent **36,7 %** de matériaux gratuitement. [[1](https://albionmarket.gg/guides/best-refining-city-setup)]
 
 Voulez-vous que je vous indique **les trajets les plus courts en zones bleues** (100 % sécurisés) pour rejoindre Lymhurst, Fort Sterling ou Martlock depuis Thetford ?
-
-Hello, c'est Claude.
