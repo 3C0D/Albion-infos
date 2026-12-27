@@ -24,3 +24,6 @@ Ces deux rangs : tout l'équipement peut être perdu.
 - Agent d'expédition d'une ville.
 - Solo : Standard.
 - Groupe : Vétéran.
+
+### Ennemis des donjons
+- 5 factions : Morgana, Morts-vivants, Hérétiques, Gardiens, Démons.

@@ -13,6 +13,11 @@ Découper si (nombre de morceaux × prix du morceau) dépasse le prix du poisson
 - Rare : comparer, il vaut souvent plus entier (ingrédient de plat).
 - Anguille, vivaneau, kraken : en priorité entiers.
 
+### Coffre plein
+- Découper d'abord les communs, puis les palourdes (écart de prix minime).
+- Anguilles et crabes : mettre en ordre de vente (sortent du coffre).
+- ⚠️ Découpe définitive.
+
 ### Sauces (cuisinier)
 
 | Sauce | Morceaux | Algues | Enchantement |
@@ -24,6 +29,7 @@ Découper si (nombre de morceaux × prix du morceau) dépasse le prix du poisson
 - Basique : se vend vite.
 - Raffinée : si son prix dépasse 3 fois la basique (vente plus lente).
 - Spéciale : à éviter à Thetford (faible demande).
+- Stock qui se vend mal à Thetford : garder pour vendre ailleurs.
 - Sans algues : vendre les morceaux.
 
 ### Plats de poisson

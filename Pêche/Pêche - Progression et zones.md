@@ -43,8 +43,18 @@ Argent pour 1 000 de renommée (revente nette à Thetford, sans Premium ; prix d
 | Chillhag | bleue | T3 | 107 |
 | Nightcreak Marsh | jaune | T5 | 122 |
 
-- Marais T6 autour de Thetford : palourdes et anguilles.
 - Montagne T6 (Cairn Cloch) : Œil-de-chat des montagnes (T5).
+
+### Rares des marais (zones jusqu'à T6)
+
+| Famille | T3 (zones T3+) | T5 (zones T5+) | Part en marais |
+|---|---|---|---|
+| Palourde | Greenmoor | Murkwater | la moitié des rares |
+| Anguille | Greenriver | Redspring | minoritaire |
+| Crabe | Lowriver | Drybrook | minoritaire |
+
+- Canne T6 : rares T3 (15 %), rares T5 (5 %).
+- Rares T7 : zones T7 et plus seulement.
 
 ### Suite
 1. T4 à T6 : zones bleues et jaunes près de Thetford.

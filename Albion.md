@@ -65,6 +65,7 @@ Retour de ressources (part des matériaux rendus) :
 - Forge du guerrier : plaques, épées, haches, masses.
 - Pavillon de chasse : cuir, arcs, bâtons nature.
 - Tour du mage : tissu, autres bâtons.
+- Swamp Cross : aussi cuisine, laboratoire d'alchimiste, sellerie (à vérifier en jeu).
 - Capitales : ateliers de joueurs, taxe libre (comparer sur la carte N).
 - Onglets à droite : 1er armes ou outils, 2e armures, capes, sacs, 3e Étudier.
 - Capuches, torses et bottes : 2e onglet seulement.
@@ -79,6 +80,11 @@ Retour de ressources (part des matériaux rendus) :
 ### Banque et voyage
 - Une banque par ville : regrouper les stocks là où l'on fabrique et vend.
 - Planificateur de voyage (PNJ) : téléport payant entre villes royales, selon le poids.
+
+### Guildes et factions
+- Guilde : créée par un joueur (coût en argent), taxe possible sur les gains des membres.
+- Factions : 6 villes (Thetford, Lymhurst, Fort Sterling, Martlock, Bridgewatch, Caerleon).
+- ⚠️ Caerleon : entourée de zones rouges seulement.
 
 ### Récolte et dépeçage
 **Un outil récolte les ressources normales jusqu'à un palier au-dessus.**
