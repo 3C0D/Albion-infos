@@ -11,7 +11,7 @@ Découper si (nombre de morceaux × prix du morceau) dépasse le prix du poisson
 - Requin : 200 morceaux (découper).
 - Commun : presque toujours à découper.
 - Rare : comparer, il vaut souvent plus entier (ingrédient de plat).
-- Anguille, vivaneau, kraken : en priorité entiers.
+- Anguille, lutjan, kraken : en priorité entiers.
 
 ### Coffre plein
 - Découper d'abord les communs, puis les palourdes (écart de prix minime).
@@ -47,10 +47,10 @@ Découper si (nombre de morceaux × prix du morceau) dépasse le prix du poisson
 | Marais | Palourde | Soupe |
 | Forêt | Anguille | Ragoût |
 | Steppe | Crabe | Omelette |
-| Hautes terres | Lévrier (Lurcher) | Sandwich |
-| Montagne | Coldeye, Blindeye, Deadeye | Tourte |
+| Hautes terres | Loche : pétrée T3, franche T5, léopard T7 | Sandwich |
+| Montagne | Sar noirtête T3, cavernicole montagneux T5, sar boréal T7 | Tourte |
 | Océan | Calmar, poulpe, kraken | Salade |
-| Routes d'Avalon | Vivaneau | Rôti |
+| Routes d'Avalon | Lutjan : albruine T3, clairebrumasse T5, purebrume T7 | Rôti |
 | Terres anciennes | Leyfin | Omelette |
 
 Dans un biome : 1/2 famille locale, 1/3 et 1/6 pour deux autres.

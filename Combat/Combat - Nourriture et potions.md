@@ -16,9 +16,9 @@
 | Soupe de carotte T1 | Régénération +100 % | ~100 à 150 (indicatif) |
 | Soupe de blé T3 | Régénération +190 % | ~250 à 400 (indicatif) |
 | Soupe de chou T5 | Régénération +270 % | ~600 à 1 000 (indicatif) |
-| Poisson grillé T1 | Recharge des sorts ↓ 3,8 % | 10 morceaux par fabrication |
+| Poisson grillé T1 | Recharge des sorts ↓ 3,8 % | 10 morceaux pour 10 portions |
 
-- Poisson grillé : ✘ régénération (nombre de portions à vérifier en cuisine).
+- Poisson grillé : ✘ régénération.
 
 ### Manger son poisson commun
 
@@ -43,9 +43,9 @@
 | Anguille | Recharge des sorts ↓ | 3,5 % | 6,7 % | 9,5 % |
 | Palourde | Régénération d'énergie ↑ | 5,3 % | 10 % | 18,9 % |
 | Crabe | Coût en énergie ↓ | 3,5 % | 6,7 % | 9,5 % |
-| Lévrier (Lurcher) | Soins reçus ↑ | 3,5 % | 6,7 % | 9,5 % |
-| Vivaneau | PV max ↑ | 3,5 % | 6,7 % | 9,5 % |
-| Coldeye, Blindeye, Deadeye | Résistance au contrôle ↑ | 11,3 % | 22,5 % | 33,8 % |
+| Loche | Soins reçus ↑ | 3,5 % | 6,7 % | 9,5 % |
+| Lutjan | PV max ↑ | 3,5 % | 6,7 % | 9,5 % |
+| Sar, cavernicole | Résistance au contrôle ↑ | 11,3 % | 22,5 % | 33,8 % |
 | Calmar, poulpe, kraken | Qualité et vitesse d'artisanat ↑ | 16 | 33 | 49 |
 
 - Esturgeon, espadon T8 : durée de tes contrôles ↑ 10 %.
