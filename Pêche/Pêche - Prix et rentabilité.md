@@ -57,3 +57,4 @@ Palourde des marais noirs T7 : découper seulement sous 7 260 (30 morceaux).
 | Sar noirtête III | ~1 710 (estimation) | | | 171 |
 
 - Seuil : prix en ordre de vente ÷ nombre de morceaux.
+- Morceau à 226 (même jour) : loche franche à garder entière, cavernicole presque égal, autres à découper.
