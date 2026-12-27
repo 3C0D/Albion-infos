@@ -11,11 +11,15 @@ Découper si (nombre de morceaux × prix du morceau) dépasse le prix du poisson
 - Requin : 200 morceaux (découper).
 - Commun : presque toujours à découper.
 - Rare : comparer, il vaut souvent plus entier (ingrédient de plat).
-- Anguille, lutjan, kraken : en priorité entiers.
+- Anguille, lutjan, kraken : souvent entiers, à vérifier selon le prix.
 
 ### Coffre plein
-- Découper d'abord les communs, puis les palourdes (écart de prix minime).
-- Anguilles et crabes : mettre en ordre de vente (sortent du coffre).
+- Poissons et morceaux : piles de 999.
+- Découpe : gain de place seulement avec beaucoup d'espèces en petite quantité.
+- Rares en grosses piles : découpe sans gain de place.
+- Ordre de vente ou vente directe : libère la case.
+- Banque propre à chaque ville (Swamp Cross : dépôt séparé).
+- Onglets en plus : achetables en argent (jusqu'à 14 par ville).
 - ⚠️ Découpe définitive.
 
 ### Sauces (cuisinier)
@@ -38,7 +42,7 @@ Découper si (nombre de morceaux × prix du morceau) dépasse le prix du poisson
 - Rentable surtout avec spécialisation cuisine et focalisation.
 - Sans les deux : vendre les rares bruts.
 - ⚠️ Enchanter un plat de poisson consomme énormément de sauce.
-- Bonus de cuisine à Caerleon (non confirmé).
+- Cuisine à Caerleon : bonus de production +15 %.
 
 ### Familles de rares
 

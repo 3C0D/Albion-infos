@@ -44,12 +44,12 @@
 | Sandre T6 | Soin | 1 573 / 1 729 | Découper |
 | Clovisse blanche T3 | Énergie ↑ 5,3 % | 2 135 / 2 162 | Découper, ou soupe si rentable |
 | Palourde vaseuse T5 | Énergie ↑ 10 % | 4 286 / 4 323 | Découper, ou soupe si rentable |
-| Anguille verte T3 | Recharge ↓ 3,5 % | 2 217 / 2 162 | Vendre entière |
+| Anguille verte T3 | Recharge ↓ 3,5 % | 1 800 (brut) | Découper si morceau > 180 |
 | Anguille rosée T5 | Recharge ↓ 6,7 % | 4 742 / 4 323 | Vendre entière |
 | Crabe fouisseur T3 | Coût en énergie ↓ 3,5 % | 2 233 / 2 162 | Vendre entier |
 | Crabe de rivière T5 | Coût en énergie ↓ 6,7 % | 4 471 / 4 323 | Vendre entier |
-| Loche pétrée T3 / franche T5 | Soins reçus ↑ 3,5 / 6,7 % | à relever | Comparer au marché |
-| Sar noirtête T3 / cavernicole T5 | Résistance au contrôle ↑ 11,3 / 22,5 % | à relever | Comparer au marché |
+| Loche pétrée T3 / franche T5 | Soins reçus ↑ 3,5 / 6,7 % | pétrée 1 931, franche 4 769 (brut) | Découper si morceau > 193 / 238 |
+| Sar noirtête T3 / cavernicole T5 | Résistance au contrôle ↑ 11,3 / 22,5 % | ~1 710, 4 437 (brut) | Découper si morceau > 171 / 222 |
 | Lutjan albruine T3 | PV max ↑ 3,5 % | à relever | Vendre entier en priorité |
 
 - Rare sans prix : découper sous 10 morceaux (T3) ou 20 (T5).

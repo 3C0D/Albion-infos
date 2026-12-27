@@ -45,3 +45,15 @@ Algues comptées à leur revente nette (~600).
 | Crabe fouisseur T3 | 2 233 | 2 162 | 2 264 | 2 573 | Entier / sauce raffinée |
 
 Palourde des marais noirs T7 : découper seulement sous 7 260 (30 morceaux).
+
+### Rares relevés le 27/12/2026 (Thetford, sans Premium)
+
+| Poisson | Vente la moins chère | Achat le plus haut | Moyenne 24 h | Découper si morceau > |
+|---|---|---|---|---|
+| Loche franche V | 4 769 | 3 973 | 4 342 | 238 |
+| Cavernicole V | 4 437 | 3 927 | 3 945 | 222 |
+| Loche pétrée III | 1 931 | 123 | 1 131 | 193 (prix peu fiable) |
+| Anguille verte III | 1 800 | 1 727 | 1 786 | 180 |
+| Sar noirtête III | ~1 710 (estimation) | | | 171 |
+
+- Seuil : prix en ordre de vente ÷ nombre de morceaux.
