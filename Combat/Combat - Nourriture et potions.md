@@ -7,50 +7,58 @@
 - ⚠️ Un nouveau plat remplace l'ancien (ex. poisson à la place de la soupe).
 
 ### Que manger à l'entraînement
-- Vie qui baisse entre les combats : soupe ou poisson commun cru.
+- Vie qui baisse entre les combats : soupe.
 - Vie qui reste haute : poisson grillé (sorts plus fréquents).
 - Régénération : hors combat seulement (5 à 10 s après le dernier coup).
 
-| Choix | Effet | Coût à prévoir |
+### Soins comparés (poisson cru ou plat)
+
+| Choix | Régénération | Coût par bonus |
 |---|---|---|
-| Soupe de carotte T1 | Régénération +100 % | ~100 à 150 (indicatif) |
-| Soupe de blé T3 | Régénération +190 % | ~250 à 400 (indicatif) |
-| Soupe de chou T5 | Régénération +270 % | ~600 à 1 000 (indicatif) |
-| Poisson grillé T1 | Recharge des sorts ↓ 3,8 % | 10 morceaux pour 10 portions |
-
-- Poisson grillé : ✘ régénération.
-
-### Manger son poisson commun
-
-| Poisson | Régénération | Vente perdue (net, relevé ancien) |
-|---|---|---|
-| Gardon T1 | +30 % | |
-| Carpe T2 | +53 % | |
+| Gardon T1 | +30 % | non relevé |
+| Bar rayé / Carpe T2 | +53 % | ~390 |
+| Soupe clovisse T1 (+5,3 % énergie) | +70 % | 1 clovisse (~2 100) + 2 carottes |
 | Perche T3 | +75 % | ~590 |
+| Soupe de carotte T1 | +100 % | ~100 à 150 |
 | Brochet T4 | +113 % | ~720 |
+| Soupe palourde vaseuse T3 (+10 % énergie) | +130 % (ancien guide) | au moins 1 palourde (~4 300) |
 | Truite T5 | +150 % | ~1 200 |
 | Sandre T6 | +188 % | ~1 570 |
-| Poisson-chat T7 | +225 % | |
+| Soupe de blé T3 | +190 % | ~250 à 400 |
+| Poisson-chat T7 | +225 % | non relevé |
+| Soupe de chou T5 | +270 % | ~600 à 1 000 |
 
-- Même effet pour le poisson de mer du même palier.
-- Argent : soupe achetée moins chère que brochet, truite ou sandre mangés.
-- Intérêt du cru : renommée de pêche en plus (voir [[Pêche - Progression et zones]]).
+- Poisson : revente nette perdue à Thetford (relevé ancien).
+- Soupes simples : prix indicatifs, à vérifier.
+- Poisson de mer : même effet au même palier.
+- Intérêt du cru : renommée de pêche (voir [[Pêche - Progression et zones]]).
 
-### Manger un poisson rare ou T8
+### Que faire de chaque poisson
 
-| Poisson | Effet | T3 | T5 | T7 |
-|---|---|---|---|---|
-| Anguille | Recharge des sorts ↓ | 3,5 % | 6,7 % | 9,5 % |
-| Palourde | Régénération d'énergie ↑ | 5,3 % | 10 % | 18,9 % |
-| Crabe | Coût en énergie ↓ | 3,5 % | 6,7 % | 9,5 % |
-| Loche | Soins reçus ↑ | 3,5 % | 6,7 % | 9,5 % |
-| Lutjan | PV max ↑ | 3,5 % | 6,7 % | 9,5 % |
-| Sar, cavernicole | Résistance au contrôle ↑ | 11,3 % | 22,5 % | 33,8 % |
-| Calmar, poulpe, kraken | Qualité et vitesse d'artisanat ↑ | 16 | 33 | 49 |
+| Poisson | Effet cru | Entier / en morceaux (net) | Conseil |
+|---|---|---|---|
+| Bar rayé T2 | Soin | 389 / 432 | Découper ou manger |
+| Perche T3 | Soin | 591 / 648 | Découper |
+| Brochet T4 | Soin | 723 / 865 | Découper |
+| Truite T5 | Soin | 1 199 / 1 297 | Découper |
+| Sandre T6 | Soin | 1 573 / 1 729 | Découper |
+| Clovisse blanche T3 | Énergie ↑ 5,3 % | 2 135 / 2 162 | Découper, ou soupe si rentable |
+| Palourde vaseuse T5 | Énergie ↑ 10 % | 4 286 / 4 323 | Découper, ou soupe si rentable |
+| Anguille verte T3 | Recharge ↓ 3,5 % | 2 217 / 2 162 | Vendre entière |
+| Anguille rosée T5 | Recharge ↓ 6,7 % | 4 742 / 4 323 | Vendre entière |
+| Crabe fouisseur T3 | Coût en énergie ↓ 3,5 % | 2 233 / 2 162 | Vendre entier |
+| Crabe de rivière T5 | Coût en énergie ↓ 6,7 % | 4 471 / 4 323 | Vendre entier |
+| Loche pétrée T3 / franche T5 | Soins reçus ↑ 3,5 / 6,7 % | à relever | Comparer au marché |
+| Sar noirtête T3 / cavernicole T5 | Résistance au contrôle ↑ 11,3 / 22,5 % | à relever | Comparer au marché |
+| Lutjan albruine T3 | PV max ↑ 3,5 % | à relever | Vendre entier en priorité |
 
+- Rare sans prix : découper sous 10 morceaux (T3) ou 20 (T5).
+- Poisson grillé (↓ 3,8 %) : mieux qu'une anguille T3 crue, bien moins cher.
+- Morceaux : sauces (avec algues), poisson grillé ou vente directe, ✘ autre usage.
+- Abattoir : 0,44 par morceau.
 - Esturgeon, espadon T8 : durée de tes contrôles ↑ 10 %.
-- Contrôle : étourdissement, ralentissement, immobilisation, silence.
-- Rares : chers, à vendre plutôt qu'à manger.
+- Rares T7 : anguille, crabe 9,5 %, loche, lutjan 9,5 %, palourde 18,9 %, sar 33,8 %.
+- Prix moyen actuel : historique du marché en jeu (4 semaines).
 
 ### Plats (30 min)
 
