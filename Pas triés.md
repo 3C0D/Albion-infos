@@ -229,3 +229,5 @@ Réponse du Mode IA pour Tu vas me faire une fiche avec les villes les plus proc
 - **Bonus de rendement (+40 %).** Si vous raffinez en grosse quantité, transportez toujours vos ressources vers leur **ville bonus** (par exemple Lymhurst pour vos fibres ou Fort Sterling pour votre bois) : elles sont juste à côté de Thetford et vous rendent **36,7 %** de matériaux gratuitement. [[1](https://albionmarket.gg/guides/best-refining-city-setup)]
 
 Voulez-vous que je vous indique **les trajets les plus courts en zones bleues** (100 % sécurisés) pour rejoindre Lymhurst, Fort Sterling ou Martlock depuis Thetford ?
+
+Hello, c'est Claude.
