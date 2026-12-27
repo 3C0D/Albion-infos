@@ -27,3 +27,11 @@ Ces deux rangs : tout l'équipement peut être perdu.
 
 ### Ennemis des donjons
 - 5 factions : Morgana, Morts-vivants, Hérétiques, Gardiens, Démons.
+
+### Visibilité sur la carte
+
+| Donjon | Sur la carte du monde | Remarque |
+|---|---|---|
+| Groupe visible | Affiché | Plus grand, plus dur, meilleur butin (variable) |
+| Groupe caché | Invisible | Carte intérieure invisible |
+| Solo | Invisible | Carte intérieure invisible, ⚠️ d'autres joueurs peuvent entrer |
