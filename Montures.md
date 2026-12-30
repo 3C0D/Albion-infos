@@ -3,6 +3,7 @@ Retour : [[Albion]].
 ### Bases
 - Charge de selle : seulement monté ou juste à côté.
 - Une seule monture équipée à la fois.
+- Monture abattue, cavalier vivant : monture ✘ perdue, disponible après un délai (non confirmé).
 - Charge passive : sort **Courrier** (icône personnage avec sac).
 - Elle compte à pied, même monture disparue (démonté, donjon).
 - Galop : après 3 à 4 s sans coup reçu.

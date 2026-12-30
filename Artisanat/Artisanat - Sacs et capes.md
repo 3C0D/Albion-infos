@@ -12,6 +12,8 @@ Lié : [[Brecilien]].
 | Cape | 4 | 4 |
 
 - Version enchantée : matériaux du même enchantement, ou enchanter après.
+- Cape de Brecilien T4 : cape simple + 1 emblème de Brecilien + 1 feu féerique (Faerie Fire).
+- La cape améliorée garde la qualité de la cape simple.
 
 ### Paliers (nœuds Bag Tailor / Cape Tailor)
 
@@ -51,4 +53,5 @@ Lié : [[Brecilien]].
 
 ### Potion de soin T4 (à vérifier à l'atelier)
 - Lot de 5 : 24 bardanes + 6 œufs de poule.
+- Ingrédients : marché / île.
 - Marge faible sans focalisation ni ingrédients cultivés.

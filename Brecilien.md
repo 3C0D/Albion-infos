@@ -32,9 +32,11 @@ Lié : [[Zones et Portails]], [[Artisanat - Sacs et capes]].
 - Bonus d'artisanat : sacs, capes, potions.
 - ✘ Bonus de raffinage.
 - Des ateliers de raffinage peuvent manquer (ex. tannerie) : acheter cuir et tissu au marché.
+- Scierie absente (vu en jeu).
 
 #### Réputation
 - Camps des Brumes : objectifs à remplir.
+	- Ouvrent aussi une cache.
 - Feux follets en cage : à libérer.
 - Débloque la boutique de la ville (cape et emblèmes de Brecilien, hibou mystique).
 
@@ -42,3 +44,5 @@ Lié : [[Zones et Portails]], [[Artisanat - Sacs et capes]].
 - Brumes solo non létales : renommée, réputation, butin.
 - Enchantement puis revente : voir [[Commerce - Enchantement et revente]].
 - Sacs, capes, potions : seulement si le prix de vente couvre tous les coûts.
+- Primes des coffres : jusqu'à 30 000 pièces (vu en jeu).
+- Butin T3 : parfois sous 25 % du prix normal (vu en jeu).

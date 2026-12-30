@@ -7,6 +7,9 @@
 	- Farm solo sûr, essai du PvP sans risque financier.
 - **Rouge (T6 et T7, Royal)** : PvP mortel. full loot
 	- Tué par un joueur hostile, on perd équipement et sac.
+	- Monture équipée comprise (ramassable / détruite).
+	- Réapparition : ville de résidence (Home) / dernière ville visitée.
+	- Traverser : ✘ s'arrêter (combat, récolte), limiter le nombre de cartes rouges.
 	- Nombre d'hostiles affiché sous la mini-carte.
 - **Noire, Terres Lointaines (T5 à T8)** : PvP mortel permanent.
 	- Tous les joueurs hostiles par défaut.
