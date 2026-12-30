@@ -35,7 +35,7 @@ Utile seulement dans deux cas :
 - Enchantement : +100 de puissance par point, soit un palier (T4.1 ~ T5, T4.4 ~ T8).
 - Couleurs : .1 vert, .2 bleu, .3 violet, .4 doré.
 - Acheter déjà enchanté est souvent moins cher (filtre du marché).
-- Composants : runes (.1), âmes (.2), reliques (.3).
+- Composants : runes (.1), âmes (.2), reliques (.3), quantités dans [[Commerce - Enchantement et revente]].
 
 ### Réparations
 - Solo rentable en zones non mortelles, avec du T4.1 ou T5.1 :

@@ -30,3 +30,9 @@ Exemple : « Si vous montez une branche de spécialisation, cela va augmenter la
 devient :
 `Spécialisation niveau 100 : ↑ puissance (+200, ~2 paliers).`
 `Tenue fragile : ✘ plus résistante.
+
+
+
+
+git apply --index "C:\Users\dd200\Downloads\albion-maj.patch"
+git diff --cached

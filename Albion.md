@@ -1,5 +1,7 @@
 Fiches liées :
 - [[Commerce]]
+- [[Artisanat]]
+- [[Brecilien]]
 - [[Montures]]
 - [[Zones et Portails]]
 - [[Combat]]
@@ -69,6 +71,7 @@ Retour de ressources (part des matériaux rendus) :
 - Capitales : ateliers de joueurs, taxe libre (comparer sur la carte N).
 - Onglets à droite : 1er armes ou outils, 2e armures, capes, sacs, 3e Étudier.
 - Capuches, torses et bottes : 2e onglet seulement.
+- Détails : [[Artisanat]].
 - Étudier : démanteler un objet fabriqué (beaucoup d'XP d'artisanat).
 - Débloquer le palier suivant : fabriquer puis étudier le palier inférieur, au moins cher.
 - Recette absente : décocher « Afficher uniquement ce que vous pouvez fabriquer ».
@@ -79,7 +82,7 @@ Retour de ressources (part des matériaux rendus) :
 
 ### Banque et voyage
 - Une banque par ville : regrouper les stocks là où l'on fabrique et vend.
-- Planificateur de voyage (PNJ) : téléport payant entre villes royales, selon le poids.
+- Planificateur de voyage (PNJ) : téléport payant entre villes royales et Brecilien (voir [[Brecilien]]).
 
 ### Guildes et factions
 - Guilde : créée par un joueur (coût en argent), taxe possible sur les gains des membres.

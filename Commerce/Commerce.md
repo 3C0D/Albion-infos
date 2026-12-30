@@ -5,6 +5,7 @@ Fiches :
 - [[Commerce - Vente et profit]]
 - [[Commerce - Marché Noir]]
 - [[Commerce - Outils de prix]]
+- [[Commerce - Enchantement et revente]]
 
 Lié : [[Pêche - Tri et vente]].
 

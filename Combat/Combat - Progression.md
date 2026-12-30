@@ -34,3 +34,22 @@ La spécialisation est le niveau propre à un objet (ex. robe d'érudit).
 - Inventaire : points et XP total.
 - Sans risque : camps de monstres (carte N) en Brumes non mortelles ou zone jaune.
 - Monstres à aura : renommée ×2 à ×10.
+
+### Multiplicateurs de renommée de combat (solo)
+
+| Activité non mortelle | Multiplicateur |
+|---|---|
+| Brumes en jaune | 1,8 |
+| Zones bleues | 2,15 |
+| Zones jaunes | 2,4 |
+| Donjons trouvés dans les Brumes jaunes | 2,4 |
+| Donjon corrompu Chasseur | 2,4 |
+
+- Sans Premium : un tiers de renommée en moins qu'avec.
+
+### Mon spot : Willowsigh Marsh
+- Petits camps avec coffres à ma portée.
+- Renommée rapide.
+- ⚠️ Gros mage : risque de mise à terre.
+- Réparations constatées : ~150 000 par mise à terre.
+- Tenue T4.1 ou 5.0 pour réduire la facture.

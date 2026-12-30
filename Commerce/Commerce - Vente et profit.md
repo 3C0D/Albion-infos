@@ -29,7 +29,7 @@ Retour : [[Commerce]].
 - Exemple : bois raffiné acheté à Fort Sterling, revendu à Martlock ou Bridgewatch.
 - Transport avec monture pour les grosses quantités.
 - Téléport payé au poids : ressources très chères à téléporter.
-- Vers Caerleon : ✘ téléport avec un chargement (non confirmé).
+- Vers Caerleon : ✘ téléport avec un chargement.
 - Voir [[Montures]].
 - Risque PvP en zone rouge.
 
@@ -65,6 +65,11 @@ Revente sur place :
 | Restes d'animaux rares (pistage) | HDV, se revendent bien (potions) |
 
 HDV cités pour la sauce : Caerleon, Brecilien, Martlock (non confirmé).
+
+### Butin qui encombre la banque
+- Recycler au poste de réparation si ça rapporte plus que la vente.
+- Sinon : ordre de vente près du prix moyen.
+- Meilleures pièces : comparer avec une ville royale ou le Marché Noir (trajet déduit).
 
 ### Gros capitaux
 - Récolte et PvE en zones mortelles (T6 à T8 enchantés, coffres) : risque de tout perdre.

@@ -17,7 +17,7 @@
 
 ### Portails et instances
 **Portail vert : donjon solo (T3 à T8)**
-- Zone bleue ou jaune : non mortel, entrée fermée après **60 s**, puis abri total.
+- Zone bleue ou jaune : non mortel, entrée fermée après **30 s**, puis abri total (ancienne valeur : 60 s).
 - Zone rouge ou noire : PvP mortel, entrée fermée après **90 s**.
 	- Attendre à l'entrée qu'elle ferme avant d'avancer.
 - Papillons à l'entrée : donjon enchanté, plus dur, meilleur butin.
@@ -37,6 +37,13 @@
 - Entrée en zone rouge ou noire : Brumes mortelles.
 	- PvP permanent partout, perte totale de l'équipement.
 
+- Soins lancés : 40 % plus faibles en solo.
+- PV de nombreuses montures réduits.
+- Descendre près d'un combat : tous les sorts en recharge (15 s).
+- Fermeture : dans les 5 dernières minutes, les nouveaux feux follets mènent plus profond.
+- Portail instable : sortie à sens unique vers le monde.
+- Abbaye de Knightfall : voir [[Combat - Donjons]].
+
 **Portail orange : donjon corrompu (T5 à T8)**
 - Duel 1 contre 1, plus des démons.
 - Voir [[Combat - Donjons]].
@@ -52,10 +59,20 @@
 ### Sortie d'urgence (bloqué ou monstres trop forts)
 - **Donjon solo (vert) ou de groupe (bleu)** : sort de sortie (touche A ou R, porte bleue).
 	- Quelques secondes sans bouger ni recevoir de coup.
+- **Donjon statique (entrée fixe)** : revenir à la porte, ou Retour de monture hors combat (non confirmé).
 - **Donjon corrompu (orange)** : icône de porte en bas d'écran.
+	- Sortie avant la fin : très lente (300 s).
 	- Impossible en combat ou si un joueur t'envahit.
 - **Brumes** : sorties lumineuses aux bords de la carte, ou un autre feu follet.
 	- Sortie immédiate hors combat, vers une carte au hasard.
+
+### Repérer un joueur hostile
+- Nom et barre de vie rouges.
+- Zones jaunes et rouges : compteur près de la mini-carte.
+- Brumes : ✘ compteur, on le découvre à l'écran.
+- Sons hors écran : monter les effets, baisser la musique.
+- Joueur invisible : « ! » au-dessus de soi en descendant de monture (non confirmé).
+- Après un camp : remonter vite en selle.
 
 ### Réparations et inventaire
 - Une mise à terre use de 5 % l'équipement porté, les outils et l'équipement ramassé.
