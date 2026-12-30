@@ -6,59 +6,78 @@
 - Un seul bonus de nourriture actif à la fois (touche 2).
 - ⚠️ Un nouveau plat remplace l'ancien (ex. poisson à la place de la soupe).
 
-### Que manger à l'entraînement
-- Vie qui baisse entre les combats : soupe.
-- Vie qui reste haute : poisson grillé (sorts plus fréquents).
+### Se soigner en mangeant
+**Poisson commun cru = régénération de vie, comme une soupe, + renommée de pêcheur.**
+
+- Poisson rare cru : autre bonus, ✘ soin (tableau suivant).
 - Régénération : hors combat seulement (5 à 10 s après le dernier coup).
+- Vie qui baisse entre les combats : poisson commun ou soupe.
+- Vie qui reste haute : poisson grillé (sorts plus fréquents).
 
-### Soins comparés (poisson cru ou plat)
+| À manger | Régénération de vie | Poisson pêché (revente nette perdue) | Achat au marché (indicatif) | Renommée de pêche |
+|---|---|---|---|---|
+| Gardon / Hareng T1 cru | +30 % | non relevé | | 5 |
+| Carpe / Maquereau T2 cru | +53 % | ~390 | | 10 |
+| Perche / Plie T3 cru | +75 % | ~590 | ~775 | 15 |
+| **Soupe de carotte T1** | **+100 %** | | **~450 à 550** | ✘ |
+| Brochet / Morue T4 cru | +113 % | ~720 | ~850 à 1 070 | 20 |
+| Truite / Loup de mer T5 cru | +150 % | ~1 200 | | 30 |
+| Sandre / Saumon T6 cru | +188 % | ~1 570 | ~1 500 à 2 400 | 40 |
+| **Soupe de blé T3** | **+190 %** | | **~1 500 à 2 200** | ✘ |
+| Poisson-chat / Thon T7 cru | +225 % | non relevé | | 50 |
+| **Soupe de chou T5** | **+270 %** | | **~4 600 à 5 700** | ✘ |
 
-| Choix | Régénération | Coût par bonus |
-|---|---|---|
-| Gardon T1 | +30 % | non relevé |
-| Bar rayé / Carpe T2 | +53 % | ~390 |
-| Soupe clovisse T1 (+5,3 % énergie) | +70 % | 1 clovisse (~2 100) + 2 carottes |
-| Perche T3 | +75 % | ~590 |
-| Soupe de carotte T1 | +100 % | ~100 à 150 |
-| Brochet T4 | +113 % | ~720 |
-| Soupe palourde vaseuse T3 (+10 % énergie) | +130 % (ancien guide) | au moins 1 palourde (~4 300) |
-| Truite T5 | +150 % | ~1 200 |
-| Sandre T6 | +188 % | ~1 570 |
-| Soupe de blé T3 | +190 % | ~250 à 400 |
-| Poisson-chat T7 | +225 % | non relevé |
-| Soupe de chou T5 | +270 % | ~600 à 1 000 |
+- Renommée : sans Premium (×1,5 avec).
+- Revente perdue : mon relevé ancien à Thetford.
+- Achat : relevés de sites tiers (septembre à décembre 2026), villes et serveurs mélangés, à vérifier en jeu.
 
-- Poisson : revente nette perdue à Thetford (relevé ancien).
-- Soupes simples : prix indicatifs, à vérifier.
-- Poisson de mer : même effet au même palier.
-- Intérêt du cru : renommée de pêche (voir [[Pêche - Progression et zones]]).
+**Quoi choisir :**
+
+| Besoin | Choix le moins cher |
+|---|---|
+| ~100 % | Soupe de carotte (poisson T2 / T3 seulement pour la renommée) |
+| 110 à 150 % | Brochet ou truite : sous le prix de la soupe de blé |
+| ~190 % | Sandre ≈ soupe de blé, avec la renommée en plus |
+| 225 % et + | Poisson-chat (prix à relever), soupe de chou chère |
+
+Soupes au poisson rare (soin + énergie) :
+
+| Soupe | Régénération de vie | Énergie | Coût |
+|---|---|---|---|
+| Clovisse T1 | +70 % | +5,3 % | 1 clovisse (~2 100) + 2 carottes |
+| Palourde vaseuse T3 | +130 % (ancien guide) | +10 % | au moins 1 palourde (~4 300) |
 
 ### Que faire de chaque poisson
 
-| Poisson | Effet cru | Entier / en morceaux (net) | Conseil |
+| Poisson | Propriété si mangé cru | Entier / en morceaux (net) | Conseil |
 |---|---|---|---|
-| Bar rayé T2 | Soin | 389 / 432 | Découper ou manger |
-| Perche T3 | Soin | 591 / 648 | Découper |
-| Brochet T4 | Soin | 723 / 865 | Découper |
-| Truite T5 | Soin | 1 199 / 1 297 | Découper |
-| Sandre T6 | Soin | 1 573 / 1 729 | Découper |
-| Clovisse blanche T3 | Énergie ↑ 5,3 % | 2 135 / 2 162 | Découper, ou soupe si rentable |
-| Palourde vaseuse T5 | Énergie ↑ 10 % | 4 286 / 4 323 | Découper, ou soupe si rentable |
-| Anguille verte T3 | Recharge ↓ 3,5 % | 1 800 (brut) | Découper si morceau > 180 |
-| Anguille rosée T5 | Recharge ↓ 6,7 % | 4 742 / 4 323 | Vendre entière |
+| Bar rayé T2 | Régénération de vie +53 % | 389 / 432 | Découper ou manger |
+| Perche T3 | Régénération de vie +75 % | 591 / 648 | Découper ou manger |
+| Brochet T4 | Régénération de vie +113 % | 723 / 865 | Découper ou manger |
+| Truite T5 | Régénération de vie +150 % | 1 199 / 1 297 | Découper ou manger |
+| Sandre T6 | Régénération de vie +188 % | 1 573 / 1 729 | Découper ou manger |
+| Clovisse blanche T3 | Régénération d'énergie ↑ 5,3 % | 2 135 / 2 162 | Découper, ou soupe si rentable |
+| Palourde vaseuse T5 | Régénération d'énergie ↑ 10 % | 4 286 / 4 323 | Découper, ou soupe si rentable |
+| Anguille verte T3 | Recharge des sorts ↓ 3,5 % | 1 800 (brut) | Découper si morceau > 180 |
+| Anguille rosée T5 | Recharge des sorts ↓ 6,7 % | 4 742 / 4 323 | Vendre entière |
 | Crabe fouisseur T3 | Coût en énergie ↓ 3,5 % | 2 233 / 2 162 | Vendre entier |
 | Crabe de rivière T5 | Coût en énergie ↓ 6,7 % | 4 471 / 4 323 | Vendre entier |
 | Loche pétrée T3 / franche T5 | Soins reçus ↑ 3,5 / 6,7 % | pétrée 1 931, franche 4 769 (brut) | Découper si morceau > 193 / 238 |
 | Sar noirtête T3 / cavernicole T5 | Résistance au contrôle ↑ 11,3 / 22,5 % | ~1 710, 4 437 (brut) | Découper si morceau > 171 / 222 |
 | Lutjan albruine T3 | PV max ↑ 3,5 % | à relever | Vendre entier en priorité |
+| Calmar T3 / poulpe T5 / kraken T7 | Vitesse et qualité d'artisanat ↑ 16 / 33 / 49 | à relever | Comparer |
+| Esturgeon / espadon T8 | Durée de tes contrôles ↑ 10 % | à relever | Comparer |
+| Requin T8 | ✘ consommable (200 morceaux) | | Découper |
 
+- Renommée d'un rare mangé (sans Premium) : T3 50, T5 100, T7 150 ; esturgeon / espadon 140.
+- Rares T7 : recharge ↓ (anguille), coût en énergie ↓ 9,5 % (crabe), soins reçus ↑ (loche), PV max ↑ 9,5 % (lutjan), régénération d'énergie ↑ 18,9 % (palourde), résistance au contrôle ↑ 33,8 % (sar).
+- Anguille T7 et loche T7 : 9,5 %.
 - Rare sans prix : découper sous 10 morceaux (T3) ou 20 (T5).
-- Poisson grillé (↓ 3,8 %) : mieux qu'une anguille T3 crue, bien moins cher.
+- Poisson grillé (recharge ↓ 3,8 %) : mieux qu'une anguille T3 crue, bien moins cher.
 - Morceaux : sauces (avec algues), poisson grillé ou vente directe, ✘ autre usage.
 - Abattoir : 0,44 par morceau.
-- Esturgeon, espadon T8 : durée de tes contrôles ↑ 10 %.
-- Rares T7 : anguille, crabe 9,5 %, loche, lutjan 9,5 %, palourde 18,9 %, sar 33,8 %.
 - Prix moyen actuel : historique du marché en jeu (4 semaines).
+- Détail de la renommée : [[Pêche - Progression et zones]].
 
 ### Plats (30 min)
 
@@ -83,7 +102,7 @@
 - ≠ bonus donné au personnage.
 
 ### Potions
-**Soupe avant le combat, potion de soin pendant si nécessaire.**
+**Soupe ou poisson avant le combat, potion de soin pendant si nécessaire.**
 
 - Un seul bonus de potion actif à la fois (touche 1).
 - Farm solo contre les monstres : ✘ potion payante.
