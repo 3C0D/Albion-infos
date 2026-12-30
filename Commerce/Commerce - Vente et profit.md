@@ -10,6 +10,20 @@ Retour : [[Commerce]].
 - Thetford plutôt que Swamp Cross (plus d'acheteurs).
 - Fêtes : si les prix chutent, on peut stocker (remontée non garantie).
 
+### Gros stock sans casser le prix
+- Beaucoup d'offres → prix ↓ (surtout si chacun passe 1 pièce dessous).
+- Ordre au prix actuel ou un peu au-dessus possible (libre aussi la case).
+- Risque : invendu + mise en place perdue (2,5 %).
+- Ordres d'achat fournis : vente directe (✘ offre ajoutée au marché).
+- Très peu d'acheteurs (ex. loche pétrée) : petits lots selon le volume sur 7 jours.
+
+Exemple du 27/12 à Thetford (net par poisson, sans Premium) :
+
+| Poisson | Vente directe | Ordre de vente | Perte totale en direct |
+|---|---|---|---|
+| Loche franche (37) | ~3 655 | ~4 270 | ~23 000 |
+| Cavernicole (39) | ~3 610 | ~3 970 | ~14 000 |
+
 ### Bien acheter
 - Objet absent ou trop cher : ordre d'achat un peu au-dessus des autres, sous le prix direct.
 - Achat anticipé (ex. outil du prochain palier) :
@@ -32,6 +46,13 @@ Retour : [[Commerce]].
 - Vers Caerleon : ✘ téléport avec un chargement.
 - Voir [[Montures]].
 - Risque PvP en zone rouge.
+
+#### Poissons rares
+- Prix porté par la demande des cuisiniers.
+- Caerleon (bonus cuisine) : meilleure demande possible, prix non vérifié.
+- Ville où le poisson se pêche : ✘ forcément meilleure.
+- Avant de partir : comparer poisson entier et morceau dans la même ville.
+- ⚠️ Caerleon : zones rouges, cargaison perdue si mort.
 
 ### Biens de luxe
 Prix fixe racheté seulement dans la ville attitrée (1 000, 5 000 ou 25 000 selon le palier).
